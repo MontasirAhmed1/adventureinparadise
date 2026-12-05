@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Adventure in Paradise</title>
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"><meta name="description" content="A cheerful pixel-art platformer that is lying to you."><meta name="theme-color" content="#4aa8f0"><meta name="mobile-web-app-capable" content="yes">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"><meta name="description" content="A cheerful pixel-art platformer that is lying to you."><meta name="theme-color" content="#4aa8f0"><meta name="mobile-web-app-capable" content="yes"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Paradise">
 <style>
 :root{--bg:#4aa8f0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#10203a}}
@@ -205,4 +205,5 @@ function tctl(e){if(e.type=='touchend')initA();if(!touchUI)return;let l=0,r=0,j=
 ctl.oncontextmenu=e=>e.preventDefault();
 cv.oncontextmenu=e=>e.preventDefault();addEventListener('blur',()=>{for(const k in K)K[k]=0;if(st=='play')st='pause'});document.addEventListener('visibilitychange',()=>{if(document.hidden&&st=='play')st='pause'});
 load(0);requestAnimationFrame(loop);
-</script></body></html>
+</script><script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));</script>
+</body></html>
